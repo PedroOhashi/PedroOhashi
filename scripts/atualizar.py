@@ -5,18 +5,18 @@ import json, os, urllib.request, datetime as dt
 USUARIO = os.environ.get("GH_USER", "PedroOhashi")
 
 FRASES = [
-    "Hoje é dia de transformar um bug em aprendizado.",
-    "Um commit pequeno por dia vale mais que um gigante por mês.",
-    "Errar no código é só o computador te ensinando.",
-    "Primeiro faz funcionar, depois faz ficar bonito.",
-    "Toda grande ideia começa com um arquivo vazio.",
-    "Pergunte, teste, quebre, conserte, repita.",
-    "Código que você entende hoje é gentileza com o Pedro de amanhã.",
-    "Devagar e sempre: a sequência de commits agradece.",
-    "Se travou, respira e lê a mensagem de erro com carinho.",
-    "Aprender é o commit que nunca precisa de revert.",
-    "Hoje a nuvem torce por um teste verde.",
-    "Pequenos passos também chegam no deploy.",
+    "Today is the day to turn a bug into a learning opportunity.",
+    "A small commit a day is worth more than a giant one a month.",
+    "Making mistakes in your code is just the computer teaching you.",
+    "First make it work, then make it look good.",
+    "Every great idea begins with an empty file.",
+    "Ask, test, break, fix, repeat.",
+    "Code that you understand today is an act of kindness toward the Pedro of tomorrow.",
+    "Slow and steady: your commit history will thank you.",
+    "If things get stuck, take a breath and read the error message with care.",
+    "Learning is the commit that never needs a revert.",
+    "Today, the cloud is rooting for a green test.",
+    "Small steps also lead to deployment.",
 ]
 
 NUVEM = ('<symbol id="nuvem" viewBox="0 0 100 100"><g fill="#ffffff"><circle cx="50" cy="52" r="31"/>'
@@ -60,7 +60,7 @@ def svg_nuvem_diz(dados):
     frase = FRASES[dt.date.today().toordinal() % len(FRASES)]
     seq = sequencia(dados["dias"])
     tiles = [("commits no ano", str(dados["commits"])), ("repositórios", str(dados["repos"])),
-             ("sequência", f"{seq} dia" + ("" if seq == 1 else "s"))]
+             ("sequência", f"{seq} day" + ("" if seq == 1 else "s"))]
     out = [f'<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="830" height="200" viewBox="0 0 830 200" role="img" aria-label="A nuvem diz: {frase}">',
            f'<defs>{NUVEM}</defs>', '<rect width="830" height="200" rx="12" fill="#0f1230"/>',
            '<use href="#nuvem" x="24" y="24" width="76" height="76"/>',
