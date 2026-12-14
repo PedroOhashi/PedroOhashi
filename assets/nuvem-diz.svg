@@ -9,5 +9,5 @@
 <text x="136" y="80" font-size="16" fill="#ffffff">If things get stuck, take a breath and read the error message with care.</text>
 <rect x="24" y="124" width="254" height="56" rx="8" fill="#1b1f4b"/><text x="38" y="146" font-size="11" fill="#9a97e6">commits in the year</text><text x="38" y="170" font-size="20" font-weight="500" fill="#ffffff">84</text>
 <rect x="288" y="124" width="254" height="56" rx="8" fill="#1b1f4b"/><text x="302" y="146" font-size="11" fill="#9a97e6">repositories</text><text x="302" y="170" font-size="20" font-weight="500" fill="#ffffff">7</text>
-<rect x="552" y="124" width="254" height="56" rx="8" fill="#1b1f4b"/><text x="566" y="146" font-size="11" fill="#9a97e6">strike</text><text x="566" y="170" font-size="20" font-weight="500" fill="#ffffff">1 dia</text>
+<rect x="552" y="124" width="254" height="56" rx="8" fill="#1b1f4b"/><text x="566" y="146" font-size="11" fill="#9a97e6">strike</text><text x="566" y="170" font-size="20" font-weight="500" fill="#ffffff">1 day</text>
 </g></svg>
