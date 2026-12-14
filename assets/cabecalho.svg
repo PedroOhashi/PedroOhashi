@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="250" viewBox="0 0 830 250" role="img" aria-label="Oi, eu sou Pedro Ohashi">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="250" viewBox="0 0 830 250" role="img" aria-label="Hy, I'm Pedro Ohashi">
   <defs>
     <symbol id="nuvem" viewBox="0 0 100 100"><g fill="#ffffff"><circle cx="50" cy="52" r="31"/><circle cx="77" cy="52" r="17"/><circle cx="63.5" cy="75" r="17"/><circle cx="36.5" cy="75" r="17"/><circle cx="23" cy="52" r="17"/><circle cx="36.5" cy="29" r="17"/><circle cx="63.5" cy="29" r="17"/></g><ellipse cx="41" cy="52" rx="3.4" ry="6" fill="#0b0d26"/><ellipse cx="59" cy="52" rx="3.4" ry="6" fill="#0b0d26"/></symbol>
     <clipPath id="t0"><rect x="46" y="170" width="380" height="26"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0;0.1;0.31;0.333;1" values="0;380;380;0;0"/></rect></clipPath>
@@ -10,22 +10,22 @@
   <rect width="830" height="250" rx="12" fill="#14173a"/>
   <use href="#nuvem" x="702" y="18" width="104" height="104"/>
 
-  <text x="28" y="50" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Oi, eu sou Pedro Ohashi</text>
+  <text x="28" y="50" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#ffffff">Hy, I'm Pedro Ohashi</text>
 
   <rect x="28" y="68" width="650" height="88" rx="8" fill="#1b1f4b" stroke="#7f77dd" stroke-width="0.5"/>
   <!-- ===== EDITE O SEU TEXTO "SOBRE MIM" NAS 3 LINHAS ABAIXO (use ate ~80 letras por linha; evite os simbolos & e <) ===== -->
   <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#ffffff">
-    <text x="44" y="94">Estudante de Inteligência Artificial no CIn-UFPE buscando inovações em projetos reais.</text>
-    <text x="44" y="116">Já criei diversos projetos e tenho diversas certificações, se quiser saber mais</text>
-    <text x="44" y="138">vem conferir meu portfolio e vamos nos conectar!</text>
+    <text x="44" y="94">Artificial Intelligence student at CIn-UFPE, seeking innovations in real-world projects.</text>
+    <text x="44" y="116">I have created several projects and hold various certifications, if you’d like to know more</text>
+    <text x="44" y="138">check out my portfolio and let’s connect!</text>
   </g>
   <!-- ===== FIM DO TEXTO ===== -->
 
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#b9b6ff">
     <text x="28" y="188">&gt;</text>
-    <text x="46" y="188" clip-path="url(#t0)">construindo ideias com código e IA</text>
-    <text x="46" y="188" clip-path="url(#t1)">Amo projetos e trabalhos em equipe</text>
-    <text x="46" y="188" clip-path="url(#t2)">sempre aprendendo</text>
+    <text x="46" y="188" clip-path="url(#t0)">building ideas with code and AI</text>
+    <text x="46" y="188" clip-path="url(#t1)">I love projects and teamwork</text>
+    <text x="46" y="188" clip-path="url(#t2)">always learning and very curious</text>
   </g>
 
   <g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#d9d7ff" text-anchor="middle">
