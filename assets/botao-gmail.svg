@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="84" viewBox="0 0 270 84" role="img" aria-label="Gmail">
+<rect x="0.25" y="0.25" width="269.5" height="83.5" rx="12" fill="#1b1f4b" stroke="#7f77dd" stroke-width="0.5"/>
+<circle cx="46" cy="42" r="22" fill="#2a2f6b"/>
+<path transform="translate(34 30)" fill="#d9d7ff" d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.4-.5L12 11.9 19.6 6H4.4ZM20 7.9l-7.4 5.7a1 1 0 0 1-1.2 0L4 7.9v9.6c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V7.9Z"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="82" y="40" font-size="18" font-weight="500" fill="#ffffff">Gmail</text>
+<text x="82" y="61" font-size="12" fill="#9a97e6">Send me an email</text>
+</g>
+<text x="246" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#b9b6ff" text-anchor="middle">›</text>
+</svg>
